@@ -1,6 +1,6 @@
 """
 Linh-An Tran
-CSE 163
+CSE 163 AD
 Exploratory data analysis for the sugar and salt project. For each dataset
 (TempoLife, and Open Food Facts once it has been filtered with
 data_processing.py) this program reports the size, missing data, summaries
@@ -117,17 +117,17 @@ def assumption_checks(df: pd.DataFrame, value_column: str,
     ('share_repeated_name', a warning sign for non-independent rows).
     """
     rows = df[df[value_column].notna()]
-    grouped = rows.groupby(['food_category', group_column])
-    values = grouped[value_column]
+    keys = [rows['food_category'], rows[group_column]]
+    values = rows.groupby(keys)[value_column]
+    is_zero = rows[value_column] == 0
     repeated = rows.duplicated(['food_category', group_column, 'name'],
                                keep=False)
     return pd.DataFrame({
         'n': values.size(),
-        'share_zero': values.apply(lambda v: (v == 0).mean()).round(3),
+        'share_zero': is_zero.groupby(keys).mean().round(3),
         'median': values.median().round(3),
         'iqr': (values.quantile(0.75) - values.quantile(0.25)).round(3),
-        'share_repeated_name': repeated.groupby(
-            [rows['food_category'], rows[group_column]]).mean().round(3),
+        'share_repeated_name': repeated.groupby(keys).mean().round(3),
     })
 
 

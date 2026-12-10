@@ -1,0 +1,75 @@
+comparison,variant,nutrient,food_category,n_a,n_b,median_a,median_b,difference,ci_low,ci_high,p_value,p_holm,significant,clear
+Main: packaged OFF vs. generic TempoLife,One product per name (primary),sugar,Breads & bakery,4591,355,22.0,9.3,12.7,10.0,14.099999999999998,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,One product per name (primary),sugar,Dairy,4489,210,1.3,4.95,-3.6500000000000004,-4.1,-2.3000000000000003,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,One product per name (primary),sugar,Desserts & sweets,4576,159,21.0,42.2,-21.200000000000003,-26.6,-15.600000000000001,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,One product per name (primary),sugar,Grains & pasta,4595,71,2.0,0.7,1.3,1.1,1.5,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,One product per name (primary),sugar,Ready meals,4716,59,2.3,3.2,-0.9000000000000004,-1.6139545681043028,0.2999999999999998,0.0026,0.0156,True,False
+Main: packaged OFF vs. generic TempoLife,One product per name (primary),sugar,Salty snacks & bars,4639,84,3.5714285714286,2.9,0.6714285714286001,-0.9000000047683698,2.6714285714285717,0.0822,0.3288,False,False
+Main: packaged OFF vs. generic TempoLife,One product per name (primary),sugar,Sauces & condiments,3996,46,4.0,5.45,-1.4500000000000002,-5.9,0.20000000000000018,0.218,0.654,False,False
+Main: packaged OFF vs. generic TempoLife,One product per name (primary),sugar,Soups,4718,76,1.6,1.45,0.15000000000000013,-0.34999999999999987,0.7000000000000001,0.5694,1.0,False,False
+Main: packaged OFF vs. generic TempoLife,One product per name (primary),salt,Breads & bakery,4512,465,0.7496499999999999,1.098,-0.34835000000000016,-0.41300000000000003,-0.2729999999999999,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,One product per name (primary),salt,Dairy,4420,232,0.9,0.2855,0.6145,0.47242500000000043,0.725,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,One product per name (primary),salt,Desserts & sweets,4357,188,0.11,0.1765,-0.06649999999999999,-0.09499999999999999,-0.017,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,One product per name (primary),salt,Grains & pasta,4231,111,0.02,0.013,0.007000000000000001,0.0020000000000000018,0.01,0.638,1.0,False,False
+Main: packaged OFF vs. generic TempoLife,One product per name (primary),salt,Ready meals,4638,61,0.95,1.108,-0.15800000000000014,-0.3478953744493391,-0.0030000000000000027,0.0108,0.054000000000000006,False,False
+Main: packaged OFF vs. generic TempoLife,One product per name (primary),salt,Salty snacks & bars,4566,128,1.16,0.8065,0.3534999999999999,0.07000001132490256,0.4684999999999999,0.0014,0.0098,True,True
+Main: packaged OFF vs. generic TempoLife,One product per name (primary),salt,Sauces & condiments,4010,56,1.4685133033333502,2.7155,-1.2469866966666499,-2.8392888888888894,-0.29000000000000004,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,One product per name (primary),salt,Soups,4668,90,0.75,1.31,-0.56,-0.8931249999999995,-0.2730912,0.0002,0.0032,True,True
+Source check: packaged OFF vs. packaged TempoLife,One product per name (primary),sugar,Breakfast cereals,4674,146,15.7,20.3,-4.600000000000001,-6.399999999999999,-2.6499999999999986,0.0002,0.0012000000000000001,True,True
+Source check: packaged OFF vs. packaged TempoLife,One product per name (primary),sugar,Desserts & sweets,4600,112,21.2,48.8,-27.599999999999998,-31.1,-25.450000000000003,0.0002,0.0012000000000000001,True,True
+Source check: packaged OFF vs. packaged TempoLife,One product per name (primary),sugar,Sauces & condiments,3991,30,4.0,2.6,1.4,-0.4000000000000008,2.8,0.124,0.248,False,False
+Source check: packaged OFF vs. packaged TempoLife,One product per name (primary),salt,Breakfast cereals,4498,147,0.2,1.135,-0.935,-0.9830916666666665,-0.7180000000000001,0.0002,0.0012000000000000001,True,True
+Source check: packaged OFF vs. packaged TempoLife,One product per name (primary),salt,Desserts & sweets,4388,113,0.11,0.218,-0.108,-0.253,-0.06299999999999999,0.0002,0.0012000000000000001,True,True
+Source check: packaged OFF vs. packaged TempoLife,One product per name (primary),salt,Sauces & condiments,4044,30,1.365483870967745,1.288,0.077483870967745,-0.3862251867436075,0.5025,0.788,0.788,False,False
+Within TempoLife: packaged vs. generic,One product per name (primary),sugar,Desserts & sweets,112,159,48.8,42.2,6.599999999999994,1.0,14.0,0.0284,0.0852,False,False
+Within TempoLife: packaged vs. generic,One product per name (primary),sugar,Sauces & condiments,30,46,2.6,5.45,-2.85,-7.75,-0.19999999999999973,0.05,0.1,False,False
+Within TempoLife: packaged vs. generic,One product per name (primary),salt,Desserts & sweets,113,188,0.218,0.1765,0.04150000000000001,-0.017999999999999988,0.19999999999999998,0.169,0.169,False,False
+Within TempoLife: packaged vs. generic,One product per name (primary),salt,Sauces & condiments,30,56,1.288,2.7155,-1.4275,-3.1975000000000002,-0.29200000000000004,0.001,0.004,True,True
+Main: packaged OFF vs. generic TempoLife,All comparison rows,sugar,Breads & bakery,4582,369,21.0,9.4,11.6,9.200000000000001,13.3,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,All comparison rows,sugar,Dairy,4448,210,1.26,4.95,-3.6900000000000004,-4.1,-2.35,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,All comparison rows,sugar,Desserts & sweets,4598,159,21.0,42.2,-21.200000000000003,-26.425765049999992,-15.529500000000008,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,All comparison rows,sugar,Grains & pasta,4569,71,2.0,0.7,1.3,1.0642857142857145,1.5,0.0004,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,All comparison rows,sugar,Ready meals,4750,59,2.2,3.2,-1.0,-1.6999999999999997,0.20000000000000018,0.0008,0.0056,True,False
+Main: packaged OFF vs. generic TempoLife,All comparison rows,sugar,Salty snacks & bars,4664,86,3.57142857142857,2.9,0.6714285714285699,-0.9285714285714,2.621414999999999,0.1062,0.4248,False,False
+Main: packaged OFF vs. generic TempoLife,All comparison rows,sugar,Sauces & condiments,4054,46,4.0,5.45,-1.4500000000000002,-6.0,0.20000000000000018,0.2104,0.6312,False,False
+Main: packaged OFF vs. generic TempoLife,All comparison rows,sugar,Soups,4743,76,1.6,1.45,0.15000000000000013,-0.32999999999999985,0.7000000000000001,0.5106,1.0,False,False
+Main: packaged OFF vs. generic TempoLife,All comparison rows,salt,Breads & bakery,4510,488,0.74,1.095,-0.355,-0.41625328947368395,-0.2760983495981632,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,All comparison rows,salt,Dairy,4382,232,0.9,0.2855,0.6145,0.44487500000000046,0.713272826086956,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,All comparison rows,salt,Desserts & sweets,4375,188,0.113636363636364,0.1765,-0.062863636363636,-0.09250000000000001,-0.012500000000000011,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,All comparison rows,salt,Grains & pasta,4170,111,0.02,0.013,0.007000000000000001,0.0013529411764705854,0.01,0.682,1.0,False,False
+Main: packaged OFF vs. generic TempoLife,All comparison rows,salt,Ready meals,4661,61,0.95,1.108,-0.15800000000000014,-0.37,-0.008973076923077297,0.0078,0.039,True,True
+Main: packaged OFF vs. generic TempoLife,All comparison rows,salt,Salty snacks & bars,4585,132,1.1,0.8065,0.2935000000000001,0.028425000000000512,0.3920000000000001,0.0016,0.009600000000000001,True,True
+Main: packaged OFF vs. generic TempoLife,All comparison rows,salt,Sauces & condiments,4085,56,1.4175,2.7155,-1.298,-2.8815000000000004,-0.3274999999999999,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,All comparison rows,salt,Soups,4672,90,0.7362500000000001,1.31,-0.57375,-0.903,-0.28749999999999987,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,No dry concentrates,sugar,Breads & bakery,4599,340,21.2,8.95,12.25,9.8,13.9,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,No dry concentrates,sugar,Dairy,4446,203,1.4,4.7,-3.3000000000000003,-3.9999999999999996,-2.0,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,No dry concentrates,sugar,Desserts & sweets,4621,138,20.5,42.0,-21.5,-26.6,-15.450000000000003,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,No dry concentrates,sugar,Grains & pasta,4588,71,2.0,0.7,1.3,1.0,1.5,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,No dry concentrates,sugar,Ready meals,4729,54,2.2,3.05,-0.8499999999999996,-1.65,0.3500000000000001,0.005,0.04,True,False
+Main: packaged OFF vs. generic TempoLife,No dry concentrates,sugar,Salty snacks & bars,4650,84,3.7,2.9,0.8000000000000003,-0.7999999999999998,2.8000000000000003,0.0704,0.35200000000000004,False,False
+Main: packaged OFF vs. generic TempoLife,No dry concentrates,sugar,Sauces & condiments,4024,36,4.0,5.15,-1.1500000000000004,-6.800000000000001,0.20000000000000018,0.3264,0.9792000000000001,False,False
+Main: packaged OFF vs. generic TempoLife,No dry concentrates,sugar,Soups,4709,69,1.5,1.4,0.10000000000000009,-0.3999999999999999,0.68,0.683,1.0,False,False
+Main: packaged OFF vs. generic TempoLife,No dry concentrates,salt,Breads & bakery,4517,436,0.75,1.045,-0.29499999999999993,-0.3780000000000001,-0.24250000000000005,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,No dry concentrates,salt,Dairy,4409,225,0.929,0.275,0.654,0.49000000000000005,0.75,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,No dry concentrates,salt,Desserts & sweets,4398,147,0.11,0.14,-0.030000000000000013,-0.06499999999999999,0.012499999999999997,0.0108,0.0756,False,False
+Main: packaged OFF vs. generic TempoLife,No dry concentrates,salt,Grains & pasta,4233,111,0.02,0.013,0.007000000000000001,-0.0019999999999999983,0.01,0.7086,1.0,False,False
+Main: packaged OFF vs. generic TempoLife,No dry concentrates,salt,Ready meals,4632,56,0.9449191332533091,1.0665,-0.12158086674669089,-0.2624716872246694,0.002497513089005252,0.118,0.472,False,False
+Main: packaged OFF vs. generic TempoLife,No dry concentrates,salt,Salty snacks & bars,4571,128,1.1,0.8065,0.2935000000000001,0.028500000000000192,0.3900000000000001,0.0038,0.0342,True,True
+Main: packaged OFF vs. generic TempoLife,No dry concentrates,salt,Sauces & condiments,4040,38,1.4,2.03,-0.6299999999999999,-1.8024999999999998,-0.10466666666668459,0.041,0.246,False,False
+Main: packaged OFF vs. generic TempoLife,No dry concentrates,salt,Soups,4650,83,0.725,1.29,-0.5650000000000001,-0.873,-0.258,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,Implausible salt removed,sugar,Breads & bakery,4591,355,22.0,9.3,12.7,10.0,14.099999999999998,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,Implausible salt removed,sugar,Dairy,4489,210,1.3,4.95,-3.6500000000000004,-4.1,-2.3000000000000003,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,Implausible salt removed,sugar,Desserts & sweets,4576,159,21.0,42.2,-21.200000000000003,-26.6,-15.600000000000001,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,Implausible salt removed,sugar,Grains & pasta,4595,71,2.0,0.7,1.3,1.1,1.5,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,Implausible salt removed,sugar,Ready meals,4716,59,2.3,3.2,-0.9000000000000004,-1.6139545681043028,0.2999999999999998,0.0026,0.0156,True,False
+Main: packaged OFF vs. generic TempoLife,Implausible salt removed,sugar,Salty snacks & bars,4639,84,3.5714285714286,2.9,0.6714285714286001,-0.9000000047683698,2.6714285714285717,0.0822,0.3288,False,False
+Main: packaged OFF vs. generic TempoLife,Implausible salt removed,sugar,Sauces & condiments,3996,46,4.0,5.45,-1.4500000000000002,-5.9,0.20000000000000018,0.218,0.654,False,False
+Main: packaged OFF vs. generic TempoLife,Implausible salt removed,sugar,Soups,4718,76,1.6,1.45,0.15000000000000013,-0.34999999999999987,0.7000000000000001,0.5694,1.0,False,False
+Main: packaged OFF vs. generic TempoLife,Implausible salt removed,salt,Breads & bakery,4512,464,0.7496499999999999,1.0965,-0.3468500000000001,-0.4115,-0.2729999999999999,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,Implausible salt removed,salt,Dairy,4414,232,0.9,0.2855,0.6145,0.4884250000000003,0.7212874999999995,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,Implausible salt removed,salt,Desserts & sweets,4357,187,0.11,0.175,-0.06499999999999999,-0.09300000000000001,-0.015,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,Implausible salt removed,salt,Grains & pasta,4228,111,0.02,0.013,0.007000000000000001,0.002,0.01,0.6448,1.0,False,False
+Main: packaged OFF vs. generic TempoLife,Implausible salt removed,salt,Ready meals,4634,61,0.95,1.108,-0.15800000000000014,-0.34299999999999986,-0.007999999999999896,0.0116,0.057999999999999996,False,False
+Main: packaged OFF vs. generic TempoLife,Implausible salt removed,salt,Salty snacks & bars,4562,128,1.1575,0.8065,0.351,0.07008636482845919,0.46599999999999997,0.0022,0.0154,True,True
+Main: packaged OFF vs. generic TempoLife,Implausible salt removed,salt,Sauces & condiments,4010,56,1.4685133033333502,2.7155,-1.2469866966666499,-2.8392888888888894,-0.29000000000000004,0.0002,0.0032,True,True
+Main: packaged OFF vs. generic TempoLife,Implausible salt removed,salt,Soups,4668,90,0.75,1.31,-0.56,-0.8931249999999995,-0.2730912,0.0002,0.0032,True,True

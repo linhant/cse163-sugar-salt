@@ -1,6 +1,6 @@
 """
 Linh-An Tran
-CSE 163
+CSE 163 AD
 Loads, filters, cleans, and labels the two food datasets used in this
 project: Open Food Facts (OFF) and the TempoLife Food Nutrition Dataset.
 Every food ends up with the same columns: name, brand, dataset, group
@@ -220,7 +220,9 @@ def load_off(path: str) -> pd.DataFrame:
     in and 'unclear' otherwise. Every OFF product is treated as sold
     as-is. Sugar and salt are cleaned with clean_nutrients.
     """
-    raw = pd.read_csv(path, dtype={'code': str})
+    # Exact decimal parsing, so duplicate checks give the same result on
+    # every computer and pandas version.
+    raw = pd.read_csv(path, dtype={'code': str}, float_precision='round_trip')
     brands = raw['brands'].fillna('').str.strip()
     result = pd.DataFrame({
         'name': raw['product_name'],

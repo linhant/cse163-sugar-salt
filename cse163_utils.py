@@ -1,6 +1,6 @@
 """
 Linh-An Tran
-CSE 163
+CSE 163 AD
 A small stand-in for the course's cse163_utils.assert_equals so the tests
 can run anywhere. If you have the course's own cse163_utils.py, you can
 replace this file with it; the tests only use assert_equals.
@@ -44,5 +44,3 @@ def assert_equals(expected: object, received: object) -> None:
     else:
         assert expected == received, \
             f'Expected {expected} but received {received}'
-
-
